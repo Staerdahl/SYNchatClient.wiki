@@ -13,14 +13,14 @@
 - Vi fandt ud af vi ville lave et chatsystem - vi fik aftalt møde med vejleder kl. 13.00 d. 12-09-2018
 - https://docs.google.com/document/d/14y1MQu_U5gcRNfxgmjydFf37V46pzcedNki4VDKHp1Y/edit
 
-# Fredag
+# Onsdag
 
 **Lokation:** 
 
 **Forberedelse:**
-
+- Lave foreløbigt projektforslag
 
 **Dagsorden:**
-
+- Holde første møde med vejleder
 
 **Resume:**
