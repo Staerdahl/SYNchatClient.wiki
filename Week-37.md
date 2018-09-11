@@ -1,7 +1,7 @@
 # Tirsdag
 
 **Lokation:** 
-
+-Projektlokalet bygning 44
 **Forberedelse:**
 Læse 
 
