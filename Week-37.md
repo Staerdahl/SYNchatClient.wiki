@@ -1,9 +1,9 @@
-# Onsdag
+# Tirsdag
 
 **Lokation:** 
 
 **Forberedelse:**
-
+Læse 
 
 **Dagsorden:**
 
