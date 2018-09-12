@@ -16,11 +16,26 @@
 # Onsdag
 
 **Lokation:** 
-
+mmmi
 **Forberedelse:**
 - Lave foreløbigt projektforslag
 
 **Dagsorden:**
 - Holde første møde med vejleder
+- Færdiggører projektforslag
 
 **Resume:**
+Betragtninger fra vejledermøde:
+- Det er vigtigt at gruppen får overblik over hvem som er god til hvad og hvad vi gerne vil,
+
+- Det er vigtigt at gruppen har god komunikation over hvad som de enkelte par laver.
+
+- Ccm kan evt takles ved at tilpasse en velkomst besked til de forskellig nationaliteter baseret på IP.
+
+- Diskret matematik kan indrages ved at bruge et krypterings bibliotek til serveren, husk at argumenteret for hvorfor den kryptering er lært
+
+- Android er ikke en god ide, da vi ikke har meget tid til at sætte os ind I det og dani dosen’t know it
+
+- Kontakt ronald about getting acces to the servers, and argue why we shuld have acces to the server from outside SDU.
+
+- Beslut roller og organisationene af scrum 
