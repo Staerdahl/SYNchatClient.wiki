@@ -5,8 +5,7 @@
 **Forberedelse:**
 - Intet forberedelse
 **Dagsorden:**
-- Påbegynd første stadier af projektarbejde:
-Kravspecifikation
+- Påbegynd første stadier af projektarbejde: Kravspecifikation
 **Resume:**
 
 # Onsdag
