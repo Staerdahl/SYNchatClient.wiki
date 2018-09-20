@@ -1,4 +1,4 @@
-# SM: 
+# SM: Lasse Fisker
 # Onsdag
 
 **Lokation:** 
