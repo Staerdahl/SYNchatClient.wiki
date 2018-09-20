@@ -1,4 +1,4 @@
-# SM: 
+# SM: Patrick Christoffersen
 # Onsdag
 
 **Lokation:** 
