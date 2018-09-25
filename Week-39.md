@@ -17,8 +17,10 @@ Færdiggørelse af "Project foundation" samt aflevering.
 # Fredag
 
 **Lokation:** 
+Bygning 44 ved siden af lokale 175
 
 **Forberedelse:**
+Kig eventuelt på hvordan servere stilles op i java, samt client-server chat-systemer
 
 
 **Dagsorden:**
