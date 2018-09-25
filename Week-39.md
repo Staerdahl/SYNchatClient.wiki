@@ -14,7 +14,7 @@ Færdiggørelse af "Project foundation" samt aflevering.
 "Project foundation" er færdig og afleveret.
 
 
-# Fredag
+# Torsdag
 
 **Lokation:** 
 Bygning 44 ved siden af lokale 175
@@ -24,6 +24,7 @@ Kig eventuelt på hvordan servere stilles op i java, samt client-server chat-sys
 
 
 **Dagsorden:**
-
+Analyse klasse diagram
+Muligvis opstart af udviklingsmiljø
 
 **Resume:**
