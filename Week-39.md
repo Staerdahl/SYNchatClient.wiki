@@ -25,6 +25,6 @@ Kig eventuelt på hvordan servere stilles op i java, samt client-server chat-sys
 
 **Dagsorden:**
 Analyse klasse diagram
-Muligvis opstart af udviklingsmiljø
 
 **Resume:**
+Analyseklassediagram påbegyndt
