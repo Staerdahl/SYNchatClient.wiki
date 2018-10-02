@@ -6,9 +6,10 @@
 **Forberedelse:** Ingen
 
 
-**Dagsorden:**  - Analyseklassediagram til designklassediagram
+**Dagsorden:**
+ - Analyseklassediagram til designklassediagram
  - Evt. udviklingsmiljø
-
+ - Foreløbigt E/R Diagram for brugere/profiler
 
 **Resume:**
 Start af designklassediagram og forbindelse af client og server på enkelt device
