@@ -6,7 +6,7 @@
 **Forberedelse:** Ingen
 
 
-**Dagsorden:** Analyseklassediagram til designklassediagram
+**Dagsorden:**  - Analyseklassediagram til designklassediagram
  - Evt. udviklingsmiljø
 
 
