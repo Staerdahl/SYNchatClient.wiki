@@ -1,12 +1,13 @@
 # SM: Lasse Fisker
 # Onsdag
 
-**Lokation:** 
+**Lokation:** Gruppelokale
 
-**Forberedelse:**
+**Forberedelse:** Ingen
 
 
-**Dagsorden:**
+**Dagsorden:** Analyseklassediagram til designklassediagram
+Evt. udviklingsmiljø
 
 
 **Resume:**
