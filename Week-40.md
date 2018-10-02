@@ -1,5 +1,5 @@
 # SM: Lasse Fisker
-# Onsdag
+# Tirsdag
 
 **Lokation:** Bygning 44 ved lokale 175
 
