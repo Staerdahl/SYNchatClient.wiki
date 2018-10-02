@@ -12,12 +12,13 @@ Evt. udviklingsmiljø
 
 **Resume:**
 
-# Fredag
+# Torsdag
 
 **Lokation:** 
 
 **Forberedelse:**
-
+- Læse gruppe 10s project foundation
+- Forberede til review af gruppe 10
 
 **Dagsorden:**
 
