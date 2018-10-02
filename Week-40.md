@@ -7,10 +7,11 @@
 
 
 **Dagsorden:** Analyseklassediagram til designklassediagram
-Evt. udviklingsmiljø
+ - Evt. udviklingsmiljø
 
 
 **Resume:**
+Start af designklassediagram og forbindelse af client og server på enkelt device
 
 # Torsdag
 
