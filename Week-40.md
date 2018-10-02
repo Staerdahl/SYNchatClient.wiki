@@ -1,7 +1,7 @@
 # SM: Lasse Fisker
 # Onsdag
 
-**Lokation:** Gruppelokale
+**Lokation:** Bygning 44 ved lokale 175
 
 **Forberedelse:** Ingen
 
