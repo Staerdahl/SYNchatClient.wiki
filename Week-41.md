@@ -15,7 +15,7 @@ Ingen
 Project Foundation rettet
 
 
-Arbejdet på designklassediagram og sekvensdiagram
+Arbejdet på designklassediagram og udarbejdet sekvensdiagram for login
 
 
 # Fredag
