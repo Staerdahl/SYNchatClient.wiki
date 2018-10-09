@@ -16,13 +16,13 @@ Start af designklassediagram, forbindelse af client og server på enkelt device 
 
 # Torsdag
 
-**Lokation:** 
+**Lokation:** Gruppelokale i Barakkerne
 
 **Forberedelse:**
 - Læse gruppe 10s project foundation
 - Forberede til review af gruppe 10
 
-**Dagsorden:**
+**Dagsorden:** Forberedelse til review af anden gruppe og review på eget dokument
 
 
-**Resume:**
+**Resume:** To veloverståede reviews af både eget dokument og anden gruppes dokument
