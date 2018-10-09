@@ -1,4 +1,4 @@
-# SM: Patrick Christoffersen
+# SM: Josef Pham
 # Onsdag
 
 **Lokation:** 
