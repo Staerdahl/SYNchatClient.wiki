@@ -1,19 +1,24 @@
-# SM: Josef Pham
+# SM: Patrick Christoffersen
 # Onsdag
 
-**Lokation:** 
+**Lokation:**
+Projektlokale ved U175
 
-**Forberedelse:**
-
+**Forberedelse:** 
+Ingen
 
 **Dagsorden:**
 
 
 **Resume:**
+Project Foundation rettet
+Arbejdet på designklassediagram og sekvensdiagram
+
 
 # Fredag
 
 **Lokation:** 
+Projektlokale ved U175
 
 **Forberedelse:**
 
