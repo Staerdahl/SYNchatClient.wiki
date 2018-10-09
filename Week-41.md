@@ -11,7 +11,10 @@ Ingen
 
 
 **Resume:**
+
 Project Foundation rettet
+
+
 Arbejdet på designklassediagram og sekvensdiagram
 
 
