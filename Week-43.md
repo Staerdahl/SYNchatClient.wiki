@@ -1,5 +1,5 @@
 # SM: Josef Pham
-# Onsdag
+# Tirsdag
 
 **Lokation:** 
 
@@ -11,7 +11,7 @@
 
 **Resume:**
 
-# Fredag
+# Torsdag
 
 **Lokation:** 
 
