@@ -24,9 +24,15 @@ Arbejdet på designklassediagram og udarbejdet sekvensdiagram for login
 Projektlokale ved U175
 
 **Forberedelse:**
-
+Ingen
 
 **Dagsorden:**
+
+Giv besked mht midtvejsevaluering d. 12.
+
+Begynd at definere interfaces
+
+Start kodning af login
 
 
 **Resume:**
