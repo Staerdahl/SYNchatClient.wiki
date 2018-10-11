@@ -1,5 +1,5 @@
 # SM: Patrick Christoffersen
-# Onsdag
+# Tirsdag
 
 **Lokation:**
 Projektlokale ved U175
@@ -18,7 +18,7 @@ Project Foundation rettet
 Arbejdet på designklassediagram og udarbejdet sekvensdiagram for login
 
 
-# Fredag
+# Torsdag
 
 **Lokation:** 
 Projektlokale ved U175
