@@ -1,5 +1,29 @@
 # SM: Josef Pham
+# Mandag
+
+**Lokation:** 
+
+**Forberedelse:**
+
+
+**Dagsorden:**
+
+
+**Resume:**
+
 # Tirsdag
+
+**Lokation:** 
+
+**Forberedelse:**
+
+
+**Dagsorden:**
+
+
+**Resume:**
+
+# Onsdag
 
 **Lokation:** 
 
