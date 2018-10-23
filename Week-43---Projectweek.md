@@ -27,7 +27,8 @@
 - Vejledermøde med Danish
 
 **Resume:**
-
+- Hurtigt overstået møde med Danish - vi var godt på vej og foran de andre grupper!
+- Kommet lidt længere med implementation
 # Onsdag
 
 **Lokation:** 
