@@ -2,7 +2,7 @@
 # Mandag
 
 **Lokation:**
-- Projektlokale i bygning 44
+- Projektlokale i bygning 4
 
 **Forberedelse:**
 - Ingen forberedelse
@@ -19,6 +19,7 @@
 
 **Lokation:** 
 - Projektlokale i bygning 44
+
 **Forberedelse:**
 - Ingen forberedelse
 
@@ -32,12 +33,13 @@
 # Onsdag
 
 **Lokation:** 
+- Projektlokale i bygning 44
 
 **Forberedelse:**
-
+- Ingen forberedelse
 
 **Dagsorden:**
-
+- Arbejde videre med implementering
 
 **Resume:**
 
