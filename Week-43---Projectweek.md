@@ -42,15 +42,35 @@
 - Arbejde videre med implementering
 
 **Resume:**
+- Fået forbindelse fra præsentationslag til server, og fra server til database
+men mangler endnu en forbindelse hele vejen igennem.
+- Fået opstartet på rapport (meget lidt)
 
 # Torsdag
 
 **Lokation:** 
+- Projektlokale i bygning 44
 
 **Forberedelse:**
-
+- Ingen forberedelse
 
 **Dagsorden:**
+- Arbejde videre med implementering
+- Evt. skrive videre på rapport
 
+**Resume:**
+
+# Fredag
+
+**Lokation:** 
+- Projektlokale i bygning 44
+
+**Forberedelse:**
+- Ingen forberedelse
+
+**Dagsorden:**
+- Opsamling på projektugen
+- Arbejde videre med implementering
+- Evt. skrive på rapport
 
 **Resume:**
