@@ -77,3 +77,7 @@ men mangler endnu en forbindelse hele vejen igennem.
 - Evt. skrive på rapport
 
 **Resume:**
+- Ny GUI layout (tilføjet registration vindue)
+- Funktionelt chat i GUI
+- Kigget på design dokumenter
+- Skrevet lidt videre på rapport
