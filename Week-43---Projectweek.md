@@ -59,6 +59,9 @@ men mangler endnu en forbindelse hele vejen igennem.
 - Evt. skrive videre på rapport
 
 **Resume:**
+- Stødte på problemer med at vise chat i præsentationslaget
+- Mangler at vise den anden part som skriver
+- Skrevet lidt videre på rapport
 
 # Fredag
 
