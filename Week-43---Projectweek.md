@@ -2,7 +2,7 @@
 # Mandag
 
 **Lokation:**
-- Projektlokale i bygning 4
+- Projektlokale i bygning 44
 
 **Forberedelse:**
 - Ingen forberedelse
@@ -30,6 +30,7 @@
 **Resume:**
 - Hurtigt overstået møde med Danish - vi var godt på vej og foran de andre grupper!
 - Kommet lidt længere med implementation
+
 # Onsdag
 
 **Lokation:** 
