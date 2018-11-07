@@ -13,7 +13,7 @@
 **Resume:**
 - objekter af message færdig, de andre påbegyndt
 
-# Tirsdag
+# Onsdag
 
 **Lokation:** 
 
@@ -25,7 +25,7 @@
 
 **Resume:**
 
-# Onsdag
+# Torsdag
 
 **Lokation:** 
 
