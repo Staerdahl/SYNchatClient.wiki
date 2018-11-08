@@ -14,17 +14,18 @@
 - objekter af message færdig, de andre påbegyndt
 
 # Onsdag
-- Projektlokale bygning 44
 
 **Lokation:** 
+- Projektlokale bygning 44
 
 **Forberedelse:**
-
+- ingen
 
 **Dagsorden:**
-
+- user/profile/friendlist + fix af merge conflicts
 
 **Resume:**
+- fixede merge conflicts + næsten færdig med user
 
 # Torsdag
 
@@ -32,9 +33,9 @@
 - Projektlokale bygning 44
 
 **Forberedelse:**
-
+- ingen
 
 **Dagsorden:**
-
+- user/profile/friendlist + fix message bug
 
 **Resume:**
