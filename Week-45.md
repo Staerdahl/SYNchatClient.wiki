@@ -14,6 +14,7 @@
 - objekter af message færdig, de andre påbegyndt
 
 # Onsdag
+- Projektlokale bygning 44
 
 **Lokation:** 
 
@@ -28,6 +29,7 @@
 # Torsdag
 
 **Lokation:** 
+- Projektlokale bygning 44
 
 **Forberedelse:**
 
