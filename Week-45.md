@@ -36,6 +36,7 @@
 - ingen
 
 **Dagsorden:**
-- user/profile/friendlist + fix message bug
+- user/profile/friendlist + fix message bug + dokumentations video
 
 **Resume:**
+- dokumentations video færdig
