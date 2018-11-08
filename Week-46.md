@@ -1,4 +1,4 @@
-# SM: Sigurd Espersen
+# SM: Rasmus Jensen
 # Tirsdag
 
 **Lokation:** 
