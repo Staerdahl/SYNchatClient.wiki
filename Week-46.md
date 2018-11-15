@@ -15,21 +15,23 @@ fik fikset fejlen(var et problem hvor clienten ikke modtog hvad den skulle bruge
 # Onsdag
 
 **Lokation:** 
+projektlokale byg 44
 
 **Forberedelse:**
-
+-
 
 **Dagsorden:**
-
+arbejde videre
 
 **Resume:**
-
+fik fixet gui og public chat, fik lavet et overblik over og prioritering af de emner som mangler at blive behandlet i koden
 # Torsdag
 
 **Lokation:** 
+projektlokale byg 44
 
 **Forberedelse:**
-
+na
 
 **Dagsorden:**
 
