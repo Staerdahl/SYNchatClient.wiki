@@ -34,6 +34,8 @@ projektlokale byg 44
 na
 
 **Dagsorden:**
+videre arbejde på de udvalgte workflows
 
 
 **Resume:**
+arbejdede videre på scalability, update profile, and diagrams
