@@ -39,11 +39,14 @@ Serverpatterns fortsat.
 # Torsdag
 
 **Lokation:** 
+Gruppelokale
 
 **Forberedelse:**
 
 
 **Dagsorden:**
-
+Debugging af client
+Docker server initialization
+Report writing
 
 **Resume:**
