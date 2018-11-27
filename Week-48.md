@@ -1,12 +1,12 @@
 # SM: Lasse Fisker
 # Tirsdag
 
-**Lokation:** 
+**Lokation:** Gruppelokale
 
 **Forberedelse:**
 
 
-**Dagsorden:**
+**Dagsorden:** Bug Fixing of Java code and working on distribution of server via Docker alongside report work.
 
 
 **Resume:**
