@@ -1,7 +1,7 @@
 # SM: Lasse Fisker
 # Tirsdag
 
-**Lokation:** Gruppelokale
+**Lokation:** Group Room
 
 **Forberedelse:**
 
@@ -9,16 +9,16 @@
 **Dagsorden:** Bug Fixing of Java code and working on distribution of server via Docker alongside report work.
 
 
-**Resume:**
+**Resume:** Central features fixed
 
 # Onsdag
 
-**Lokation:** 
+**Lokation:** Group Room
 
 **Forberedelse:**
 
 
-**Dagsorden:**
+**Dagsorden:** Further bug fixing and improvement of docker distribution through swarm. More report work
 
 
 **Resume:**
