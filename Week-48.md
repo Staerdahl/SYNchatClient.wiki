@@ -21,16 +21,16 @@
 **Dagsorden:** Further bug fixing and improvement of docker distribution through swarm. More report work
 
 
-**Resume:**
+**Resume:** Key features bug fixed and attempt at running the server in a swarm
 
 # Torsdag
 
-**Lokation:** 
+**Lokation:** Group Room
 
-**Forberedelse:**
-
-
-**Dagsorden:**
+**Forberedelse:** 
 
 
-**Resume:**
+**Dagsorden:** Final group day of coding, now only reportwork
+
+
+**Resume:** Final day of bug fixing
