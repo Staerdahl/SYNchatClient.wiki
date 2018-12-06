@@ -3,8 +3,8 @@
 
 **Lokation:** 
 - Projektlokale i bygning 44
-**Forberedelse:**
 
+**Forberedelse:**
 
 **Dagsorden:**
 - Program gennemgang
@@ -18,22 +18,26 @@
 
 **Lokation:** 
 - Hjemme hos Sigurd
+
 **Forberedelse:**
 
-
 **Dagsorden:**
+- Scrum og update sprint
 - Skrive rapport hele dagen
 
 **Resume:**
-- 
+- Færdigt design afsnit
+- Næsten færdig CCM analyse
+- Mangler stadig dele på implementation & diskussion
 # Torsdag
 
 **Lokation:** 
+- Hjemme hos Sigurd
 
 **Forberedelse:**
 
-
 **Dagsorden:**
-
+- Update sprint
+- Rapport hele dagen
 
 **Resume:**
