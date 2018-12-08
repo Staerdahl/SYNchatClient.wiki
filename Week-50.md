@@ -1,10 +1,11 @@
-# SM: Patrick Christoffersen
+# SM: Peter Andersen
 # Tirsdag
 
 **Lokation:** 
 
 **Forberedelse:**
-
+- Gennemlæs og ret rapport
+- Rette kilder, bilag, figur nr. osv
 
 **Dagsorden:**
 
