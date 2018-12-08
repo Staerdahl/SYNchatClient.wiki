@@ -41,3 +41,7 @@
 - Rapport hele dagen
 
 **Resume:**
+- Færdiggjorde CCM analyse
+- Færdiggjorde implementation, diskussion
+- Færddigjorde konklusion og abstract
+- Aftalt at alle medlemmer skal rette rapport igennem inden næste møde
